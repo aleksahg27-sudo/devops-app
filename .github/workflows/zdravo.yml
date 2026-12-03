@@ -1,0 +1,17 @@
+name: Zdravo
+
+on: push
+
+jobs:
+  pozdrav:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pozdrav
+        run: echo "Zdravo iz GitHub Actions!"
+
+      - name: Gde sam i ko sam
+        run: |
+          whoami
+          pwd
+          uname -a
+          ls -la
