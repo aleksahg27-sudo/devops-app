@@ -1,6 +1,6 @@
 # devops-app
 
-![CI](https://github.com/TVOJE-IME/devops-app/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/aleksahg27-sudo/devops-app/actions/workflows/ci.yml/badge.svg)
 
 Mala Flask aplikacija za vežbanje CI/CD-ja.
 
