@@ -24,7 +24,7 @@ def zbir():
         b = int(request.args["b"])
     except (KeyError, ValueError):
         return jsonify(greska="Parametri a i b moraju biti celi brojevi."), 400
-    return jsonify(rezultat=a - b)
+    return jsonify(rezultat=a + b)
 
 
 @app.post("/zadaci")
