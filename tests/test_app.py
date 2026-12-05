@@ -27,6 +27,11 @@ def test_proizvod(klijent):
     assert odgovor.status_code == 200
     assert odgovor.get_json()["rezultat"] == 6
 
+def test_razlika(klijent):
+    odgovor = klijent.get("/razlika?a=3&b=2")
+    assert odgovor.status_code == 200
+    assert odgovor.get_json()["rezultat"] == 1
+
 def test_pocetna(klijent):
     odgovor = klijent.get("/")
     assert odgovor.status_code == 200
@@ -38,6 +43,10 @@ def test_zbir_los_ulaz(klijent):
 
 def test_proizvod_los_ulaz(klijent):
     odgovor = klijent.get("/proizvod?a=dva&b=3")
+    assert odgovor.status_code == 400
+
+def test_razlika_los_ulaz(klijent):
+    odgovor = klijent.get("/razlika?a=dva&b=3")
     assert odgovor.status_code == 400
 
 def test_dodaj_i_procitaj_zadatak(klijent):

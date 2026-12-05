@@ -26,6 +26,15 @@ def zbir():
         return jsonify(greska="Parametri a i b moraju biti celi brojevi."), 400
     return jsonify(rezultat=a + b)
 
+@app.get("/razlika")
+def razlika():
+    try:
+        a = int(request.args["a"])
+        b = int(request.args["b"])
+    except (KeyError, ValueError):
+        return jsonify(greska="Parametri a i b moraju biti celi brojevi."), 400
+    return jsonify(rezultat=a - b)
+
 @app.get("/proizvod")
 def proizvod():
     try:
