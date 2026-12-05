@@ -19,13 +19,6 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: ruff check .
       - run: pytest -v
-      - name: Proba tajne
-        env:
-          TAJNA: ${{ secrets.MOJA_TAJNA }}
-        run: |
-          echo "Tajna je: $TAJNA"
-          echo "Duzina: ${#TAJNA}"
-
 
   docker:
     needs: test
